@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "safetune"
+version = "0.0.1"
+description = "Safe Bayesian optimization for quadrotor PID autotuning"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+
+[tool.setuptools.packages.find]
+include = ["safetune*"]
+exclude = ["results*", "esp32*", "scripts*"]

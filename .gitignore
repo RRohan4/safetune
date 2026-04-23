@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+
+# Testing / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Secrets / local config
+.env
+*.local.yml
+secrets.yml
+
+# Logs and large artifacts
+*.log
+results/**/*.bbl
+results/**/*.bfl
+results/**/raw/
+results/**/*.npz
+results/**/*.mp4
+results/**/*.mov
+
+# Arduino / PlatformIO build outputs
+esp32/build/
+esp32/.pio/
+*.hex
+*.elf
+*.bin
+
+# Betaflight / blackbox dumps
+*.bbl
+*.BBL
+*.BFL
+
+# Claude Code local settings
+.claude/
+
+# Not-yet-implemented scaffolding (tracked once real code lands)
+safetune/
+esp32/
+results/
+environment.yml
+scripts/run_sim_bo.py
+scripts/run_real_bo.py
